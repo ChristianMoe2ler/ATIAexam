@@ -1,0 +1,16 @@
+data/
+datasets/
+*.png
+*.json
+*.jpg
+*.png.json
+*.pyc
+*.pt
+*.0
+/predictions_run2
+/predictions_run2Darwin
+.python-version
+__pycache__/
+new_data_128/
+predictions/
+results/
